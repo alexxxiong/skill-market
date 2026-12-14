@@ -1,5 +1,7 @@
 # InspirAI Skill Market
 
+> This fork is archived. Use [inspirai-store/skill-market](https://github.com/inspirai-store/skill-market) for current plugins and updates, including apple-gift-card.
+
 A collection of AI-powered plugins for Claude Code.
 
 ## Installation
@@ -34,10 +36,10 @@ Then browse and install plugins:
 | [chplg-devtools](./plugins/chplg-devtools-skill/) | Chrome 扩展调试 - 收集日志、错误、网络请求，MCP 集成查询 |
 | [apple-gift-card](./plugins/apple-gift-card-skill/) | 美区 Apple 电子礼品卡 · Amazon 下单与查单、邮件领取、访问受限排查和 App Store 兑换 |
 
-### Install Apple Gift Card from this fork
+### Install Apple Gift Card from the maintained marketplace
 
 ```bash
-claude plugin marketplace add alexxxiong/skill-market
+claude plugin marketplace add inspirai-store/skill-market
 claude plugin install apple-gift-card@skill-market
 ```
 
