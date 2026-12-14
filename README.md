@@ -32,6 +32,14 @@ Then browse and install plugins:
 | [audit](./plugins/skill-audit/) | Skill 重叠分析 - 检测功能重复，辅助精简配置 |
 | [evo](./plugins/evo-skill/) | 技能自我进化 - 检测流程问题信号，生成报告，引导改进 |
 | [chplg-devtools](./plugins/chplg-devtools-skill/) | Chrome 扩展调试 - 收集日志、错误、网络请求，MCP 集成查询 |
+| [apple-gift-card](./plugins/apple-gift-card-skill/) | 美区 Apple 电子礼品卡 · Amazon 下单与查单、邮件领取、访问受限排查和 App Store 兑换 |
+
+### Install Apple Gift Card from this fork
+
+```bash
+claude plugin marketplace add alexxxiong/skill-market
+claude plugin install apple-gift-card@skill-market
+```
 
 ## Install a specific plugin
 
